@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "This is just a demo of CITATION.cff.  You do not need to cite this software."
+message: "Work on PycnMix dataset"
 authors:
-- family-names: Frajka-Williams
-  given-names: Eleanor
-  orcid: https://orcid.org/0000-0001-8773-7838
+- family-names: Moritz
+  given-names: Till
+  orcid:
   affiliation: University of Hamburg, Bundesstraße 53, 20146 Hamburg, Germany
-title: template-project
+title: pycnmix
 version: 0.0.0
-date-released: 2025-04-12
-url: https://github.com/eleanorfrajka/template-project
+date-released:
+url: https://github.com/tillmrtz/pycnmix
