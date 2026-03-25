@@ -1,0 +1,27 @@
+# Development dependencies only (base dependencies included via pyproject.toml)
+
+# Jupyter and notebooks
+jupyterlab>=4.0
+nbconvert>=7.8
+myst-nb>=1.0
+nbsphinx>=0.9  # optional, confirm usage
+
+# Documentation
+sphinx>=7.2
+sphinx-rtd-theme>=2.0
+pypandoc>=1.11  # optional, confirm usage
+myst-parser>=2.0
+
+# Testing
+pytest>=8.0
+pytest-cov>=4.1  # optional
+
+# Code quality
+black>=24.0
+ruff>=0.3
+pre-commit>=3.5
+codespell
+mypy>=1.8
+
+# Changelog generation
+towncrier
