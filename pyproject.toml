@@ -7,15 +7,15 @@ requires = [
 ]
 
 [project]
-name = "template-project-efw"
+name = "pycnmix"
 description = "Example template project for docs, pip install and git"
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [
-  { name = "Eleanor Frajka-Williams", email = "eleanorfrajka@gmail.com" },
+  { name = "Till Moritz", email = "t.moritz2000@gmail.com" },
 ]
 maintainers = [
-  { name = "Eleanor Frajka-Williams", email = "eleanorfrajka@gmail.com" },
+  { name = "Till Moritz", email = "t.moritz2000@gmail.com" },
 ]
 requires-python = ">=3.9"
 classifiers = [
@@ -28,17 +28,15 @@ classifiers = [
 # Define which fields are read from files/tools
 dynamic = ["version", "dependencies", "optional-dependencies"]
 [project.urls]
-documentation = "https://github.com/eleanorfrajka/template-project"
-homepage = "https://github.com/eleanorfrajka/template-project"
-repository = "https://github.com/eleanorfrajka/template-project"
+repository = "https://github.com/tillmrtz/pycnmix"
 
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["template_project"]
+include = ["pycnmix"]
 
 [tool.setuptools.package-data]
-"template_project" = ["py.typed", "*.yaml", "*.yml", "*.json"]
+"pycnmix" = ["py.typed", "*.yaml", "*.yml", "*.json"]
 
 [tool.setuptools.dynamic]
 dependencies = { file = ["requirements.txt"] }
@@ -47,12 +45,6 @@ dependencies = { file = ["requirements.txt"] }
 dev = { file = ["requirements.txt", "requirements-dev.txt"] }
 # pip install -e ".[dev]"
 # Note: Add other groups like 'docs', 'test' as needed
-
-[tool.setuptools_scm]
-write_to = "template_project/_version.py"
-write_to_template = "__version__ = '{version}'"
-version_scheme = "no-guess-dev"
-local_scheme = "no-local-version"
 
 [tool.check-manifest]
 ignore = [
@@ -104,7 +96,7 @@ max-complexity = 15
 max-statements = 75
 # Maximum number of arguments for function / method
 max-args = 8
-# Maximum number of branches for function / method body  
+# Maximum number of branches for function / method body
 max-branches = 20
 # Maximum number of return statements in function / method body
 max-returns = 8
@@ -138,7 +130,7 @@ ignore_missing_imports = true
 # Usage examples:
 #   pytest                         # Run all tests
 #   pytest -m "not slow"          # Skip slow tests
-#   pytest -m "integration"       # Run only integration tests  
+#   pytest -m "integration"       # Run only integration tests
 #   pytest -m "unit and not slow" # Run fast unit tests
 #   pytest -m "network"           # Run only tests requiring network
 #   pytest -m "file_io"           # Run only file I/O tests
@@ -162,9 +154,9 @@ markers = [
 ]
 
 [tool.coverage.run]
-source = ["template_project"]
+source = ["pycnmix"]
 omit = [
-    "template_project/_version.py",
+    "pycnmix/_version.py",
     "*/tests/*",
 ]
 
@@ -185,8 +177,8 @@ show_missing = true
 
 [tool.towncrier]
 # Configuration for automated changelog generation
-package = "template_project"
-package_dir = "template_project"
+package = "pycnmix"
+package_dir = "pycnmix"
 filename = "CHANGELOG.md"
 directory = "changelog.d"
 start_string = "<!-- towncrier release notes start -->\n"
